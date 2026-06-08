@@ -1,0 +1,20 @@
+.main{
+display: grid;
+gap: 1rem;
+grid-template-rows: 200px 300px 110;
+grid-template-columns: repeat(3, 300px);
+
+grid-column-start: 2;
+grid-column-end: 3;
+}
+
+.box1{
+    background-color: rgb(54, 26, 180);
+}
+.box2{
+    background-color: rgb(185, 15, 15);
+}
+.box3{
+    background-color: blueviolet;
+}
+

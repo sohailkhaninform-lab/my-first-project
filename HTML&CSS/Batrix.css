@@ -1,0 +1,309 @@
+.container{
+
+}
+.card1{
+  display: 
+  flex;
+  justify-content: center;
+  height: 800px;
+}
+
+.left1{
+  padding: 20px;
+  width: 50%;
+}
+
+
+
+.nav{
+  display: flex;
+  gap: 4rem;
+  padding: 25px;
+  margin-bottom: 100px;
+}
+
+.left1 h1{
+  font-size: 5rem; 
+  margin-left: 2rem;
+  color: rgb(13, 18, 33);
+}
+.left1 p{
+color: gray;
+font-size: 1.5rem;
+margin-left: 2rem;
+}
+
+.ul1{
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  cursor: pointer;
+}
+.ul1alink:hover{
+  color: orangered;
+}
+
+.btn{
+  margin-left: 2rem;
+  border: none;
+  padding: 10px;
+  width: 200px;
+  height: 40px;
+  border-radius: 25px;
+  background-color: rgb(55, 55, 61);
+  color: white;
+  cursor: pointer;
+}
+.btn:hover{
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+}
+
+.bookdemo{
+  display: flex;
+  gap: 2rem;
+}
+.libook{
+  list-style: none;
+  padding-top: 10px;
+  justify-content: center;
+  font-size: 1rem;
+  color: gray;
+  cursor: pointer;
+}
+.libook:hover{
+  color: red;
+}
+
+.right1{
+  padding: 20px;
+  background-color: white;
+
+  background-image:
+    linear-gradient(to right, #dddbdb 1px, transparent 1px),
+    linear-gradient(to bottom, #f0f0f0 1px, transparent 1px);
+
+  background-size: 40px 40px;
+  width: 750px;
+}
+
+.btn2{
+   margin-left: 30rem;
+   margin-top: 1rem;
+   margin-bottom: 70px;
+  border: none;
+  padding: 10px;
+  width: 200px;
+  height: 40px;
+  border-radius: 25px;
+  background-color: rgb(55, 55, 61);
+  color: white;
+  cursor: pointer;
+}
+.btn2:hover{
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+}
+
+.card2{
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgb(250, 246, 246);
+  margin-top: 100px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.one4{
+  margin: 40px;
+  background-color: #f0f0f0;
+  width: 300px;
+  height: 400px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card3{
+  display: flex;
+  margin: 50px;
+  padding: 20px;
+  height: 800px;
+}
+.left3 h1{
+  width: 30%;
+font-size: 4rem;
+}
+
+.leadscoring{
+  display: flex;
+  gap: 1rem;
+}
+.right3{
+  background-color: white;
+
+  background-image:
+    linear-gradient(to right, #f0f0f0 1px, transparent 1px),
+    linear-gradient(to bottom, #f0f0f0 1px, transparent 1px);
+
+  background-size: 40px 40px;
+  width: 1000px;
+}
+.right3 img{
+  margin-left: 200px;
+  margin-top: 200px;
+  width: 500px;
+}
+
+.right4{
+  padding: 15px;
+}
+
+.right4 img{
+  margin-left: 50px;
+  margin-top: 50px;
+}
+
+.left4{
+  background-color: white;
+
+  background-image:
+    linear-gradient(to right, #f0f0f0 1px, transparent 1px),
+    linear-gradient(to bottom, #f0f0f0 1px, transparent 1px);
+
+  background-size: 40px 40px;
+  width: 2000px;
+  height: 700px;
+}
+
+.left4 img{
+  border-radius: 20px;
+  border: 1px solid black;
+  margin-left: 70px;
+}
+
+.img1{
+  position: relative;
+  top: 170px;
+}
+
+.card4{
+  display: 
+  flex;
+  gap: 10rem;
+  margin: 200px;
+}
+.ull1{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 100px;
+}
+
+.header1{
+margin-left: 25%;
+}
+
+.card5{
+  display: flex;
+  gap: 2rem;
+}
+
+.left5{
+background-color: rgb(245, 243, 243);
+padding: 15px;
+border-radius: 30px;
+width: 45%;
+height: 700px;
+margin-left: 100px;
+}
+
+.inleft5{
+  background-color: white;
+
+  background-image:
+    linear-gradient(to right, #f0f0f0 1px, transparent 1px),
+    linear-gradient(to bottom, #f0f0f0 1px, transparent 1px);
+
+  background-size: 40px 40px;
+  width: 600px;
+  height: 500px;
+  margin: auto;
+  border-radius: 20px;
+}
+.inleft5 img{
+  margin-top: 70px;
+  margin-left: 50px;
+}
+
+.right5{
+background-color: rgb(245, 243, 243);
+padding: 15px;
+border-radius: 30px;
+width: 45%;
+height: 700px;
+margin-right: 100px;
+}
+
+
+
+
+.card6{
+  display: flex;
+  gap: 4rem;
+  padding: 20px;
+  background-color: rgb(49, 39, 48);
+  width: 100%;
+  margin-top: 50px;
+}
+
+.left6 img{
+  width: 800px;
+  padding: 50px;
+  border: none;
+  border-radius: 25px;
+}
+.right6{
+  padding: 25px;
+
+}
+
+
+
+
+
+.inside6{
+  display: flex;
+  gap: 2rem;
+  margin-top: 150px;
+}
+
+.inside62{
+  display: flex;
+  gap: 2rem;
+  color: white;
+  margin-top: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.backroundcolor{
+    background-color: white;
+
+  background-image:
+    linear-gradient(to right, #f0f0f0 1px, transparent 1px),
+    linear-gradient(to bottom, #f0f0f0 1px, transparent 1px);
+
+  background-size: 40px 40px;
+}

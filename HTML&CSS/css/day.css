@@ -1,0 +1,30 @@
+.day{
+    background-color: blue;
+    padding: 10px;
+
+    width: 700px;
+    height: 300px;
+}
+.box{
+    width: 300px;
+    padding: 15px;
+}
+.day1{
+    background-color: red;
+    position: relative;
+    left: 15rem;
+    top: 6rem;
+    z-index: -1;
+}
+.day2{
+    background-color: blue;
+    position: fixed;
+}
+.day3{
+    background-color: yellowgreen;
+}
+.day4{
+    background-color: rgb(87, 167, 134);
+    position: sticky;
+    top: 0;
+}

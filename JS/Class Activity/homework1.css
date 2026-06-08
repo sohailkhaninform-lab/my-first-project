@@ -1,0 +1,40 @@
+
+/* Basic styling for the card container */ 
+.card-container {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 20px;
+ justify-content: center;
+ padding: 20px;
+}
+ /* Styling for individual cards */
+ .card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+.card img {
+ width: 100%;
+ height: auto;
+}
+.card-content {
+padding: 16px;
+}
+.card-title {
+margin: 0 0 10px;
+font-size: 18px;
+}
+.card-text {
+margin: 0;
+}
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+.card {
+width: 100%;
+max-width: 300px;
+}
+}

@@ -1,0 +1,184 @@
+body{
+    padding: 22px;
+}
+
+.nav{
+    background-color: rgba(24, 165, 149, 1);
+        padding: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center; border-radius: 10px;
+}
+
+.ul{
+    display: inline-flex;
+          gap: 2rem;
+          padding: 15px;
+          border-radius: 10px;
+}
+
+.modern.developer{
+    display: flex;
+    gap: 150px;
+    }
+    .btn{
+        color: #007bff;
+    }
+.our.certification{
+    display: flex
+}
+.btn{
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.certifybtn{
+    background-color: #007bff;
+    color: white;
+    margin-left: 500px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+}
+
+.box{
+    display: flex; gap: 4rem
+}
+
+.box123{
+    background-color: rgb(156, 155, 155);
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+.card{
+    display: flex;
+          gap: 2rem;
+          background-color: gainsboro;
+          padding: 15px;
+          border-radius: 10px;
+}
+.doc{
+    
+            padding: 12px;
+            width: 400px;
+            text-align: center;
+            border-radius: 10px;
+}
+.doc1{
+background-color: rgb(60, 177, 177);
+}
+.doc2{
+    background-color: rgb(242, 231, 212);
+}
+.doc3{
+     background-color: rgb(255, 146, 230);
+     width: 700px;
+}
+.doc4{
+    background-color: rgb(171, 241, 227);
+    width: 700px;
+}
+.doc5{
+    background-color: rgb(171, 241, 227);
+}
+.doc6{
+    background-color: rgb(197, 220, 237);
+}
+.typescript{
+    gap: 2rem;
+          background-color: gainsboro;
+          width: 700px;
+          padding: 15px;
+          border-radius: 10px;
+}
+.jav{
+    display: flex; gap: 2rem
+}
+.cert{
+    text-align: center;
+}
+
+.tab1{
+    display: flex; 
+    gap: 4rem; 
+    
+}
+.tablebox{
+    display: flex; 
+    gap: 2rem;
+    background-color: gainsboro; 
+    width: 500px;
+    border-radius: 10px;
+    padding: 15px;
+}
+.tablebox:hover{
+    border: 1px solid black;
+    box-shadow: 2px 2px 10px grey;
+    background-color: gainsboro;
+}
+
+.tailor{
+    display: flex;
+    gap: 4rem;
+    margin-bottom: 100px;
+    padding: 30px;
+}
+
+.looking{
+    display: flex;
+    gap: 4rem;
+    padding: 30px;
+    margin-bottom: 100px;
+}
+
+.introducting{
+    display: flex;
+    gap: 4rem;
+    padding: 30px;
+    margin-bottom: 100px;
+}
+.abtn{
+    display: flex; gap: 1rem;
+    justify-content: center;
+}
+.allbtn{
+    display: flex; gap: 1rem;
+    border: 1px solid #007bff;
+    width: 100px;
+    height: 30px;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 7px;
+}
+.allbtn:hover{
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.note{
+    display: flex; gap: 1rem;
+    border: 1px solid #007bff;
+    width: 100px;
+    height: 30px;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 7px;
+    background-color: #007bff;
+    color: white;
+}
+.note:hover{
+    background-color: #59a1ee;
+    color: white;
+    cursor: pointer;
+}
+
+.last{
+    display: flex; gap: 1rem;
+}

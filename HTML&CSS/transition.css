@@ -1,0 +1,22 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+
+.box{
+    padding: 20px;
+    width: 400px;
+    background-color: aqua;
+    transition: transform 1.9s, width 1.5s;
+}
+
+.box:hover{
+    transform: rotate(20deg);
+    width: 500px;
+    transform: scale(1.3);
+}

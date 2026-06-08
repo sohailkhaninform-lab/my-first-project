@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <h1 id="Title">Hello World</h1>
+      <p id="Demo">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus nemo
+        animi eveniet suscipit assumenda in possimus labore quod, sequi
+        praesentium debitis, soluta vel, consectetur voluptates iusto commodi
+        odio ipsa eligendi!
+      </p>
+      <button
+        type="button"
+        onclick="document.getElementById('Demo').innerHTML = 'Hello My Friend'"
+      >
+        See More
+      </button>
+
+      <hr />
+      <button
+        type="button"
+        onclick="
+          document.getElementById('Title').innerHTML =
+            'Good Bye World I have To Go To See the Galaxy'
+        "
+        onmouseout="document.getElementById('Title').innerHTML = 'Hello World'"
+      >
+        Change it If you don't like it
+      </button>
+    </div>
+  </body>
+</html>

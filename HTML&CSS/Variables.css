@@ -1,0 +1,21 @@
+
+
+:root{
+--Varcolor: aqua;
+}
+
+.box1{
+    background-color: var(--Varcolor);
+}
+
+.box2{
+    background-color: var(--Varcolor);
+}
+
+.box3{
+    background-color: var(--Varcolor);
+}
+
+.box4{
+    background-color: aqua;
+}

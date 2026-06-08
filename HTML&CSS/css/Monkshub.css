@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(to right, #858ab9, #e4aabd);
+}
+nav{
+        padding: 12px;
+        display: flex;
+        margin-left: 100px;
+        border-radius: 10px;
+        align-items: center
+
+}
+ul{
+          display: inline-flex;
+          gap: 2rem;
+          padding: 15px;
+          border-radius: 10px;
+}
+.header{
+    padding: 30px;
+    width: 400px;
+}
+.card1{
+    padding: 20px;
+    width: 270px;
+    border-radius: 10px;
+    background: linear-gradient( rgb(192, 173, 173), rgb(217, 217, 228));
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.2);
+}
+
+.line1{
+    display: flex; gap: 2rem;
+    border-radius: 7px;
+}
+
+.button{
+    padding: 8px;
+    border-radius: 100px;
+    border: black solid 1px;;
+    width: 300px;
+    height: 70px;
+    background: linear-gradient(to right, #858ab9, #e4aabd);
+    margin: 0 0 0 500px;
+}
+.button:hover{
+    background: linear-gradient(to right, #e4aabd, #858ab9);
+    cursor: pointer;
+}

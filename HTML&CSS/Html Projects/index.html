@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Styled Table</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hov2">
+      <table>
+        <thead>
+          <tr class="TH1">
+            <th>Company</th>
+            <th>Contact</th>
+            <th>Country</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Alfreds Futterkiste</td>
+            <td>Maria Anders</td>
+            <td>Germany</td>
+          </tr>
+          <tr>
+            <td>Centro comercial Moctezuma</td>
+            <td>Francisco Chang</td>
+            <td>Mexico</td>
+          </tr>
+          <tr>
+            <td>Ernst Handel</td>
+            <td>Roland Mendel</td>
+            <td>Austria</td>
+          </tr>
+          <tr>
+            <td>Island Trading</td>
+            <td>Helen Bennett</td>
+            <td>UK</td>
+          </tr>
+          <tr>
+            <td>Laughing Bacchus Winecellars</td>
+            <td>Yoshi Tannamuri</td>
+            <td>Canada</td>
+          </tr>
+          <tr>
+            <td>Magazzini Alimentari Riuniti</td>
+            <td>Giovanni Rovelli</td>
+            <td>Italy</td>
+          </tr>
+          <tr>
+            <td>Northwind Traders</td>
+            <td>Anne Dodsworth</td>
+            <td>USA</td>
+          </tr>
+          <tr>
+            <td>Paris spécialités</td>
+            <td>Marie Bertrand</td>
+            <td>France</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <br />
+    <br />
+    <br />
+    <div class="hov2">
+      <table>
+        <tr class="TH1">
+          <th>Property</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Color</td>
+          <td>Defines the text color</td>
+        </tr>
+        <tr>
+          <td>Font-size</td>
+          <td>Controls the size of the text</td>
+        </tr>
+        <tr>
+          <td>Background-color</td>
+          <td>Sets the background color</td>
+        </tr>
+        <tr>
+          <td>Margin</td>
+          <td>Creates space outside an element</td>
+        </tr>
+        <tr>
+          <td>Padding</td>
+          <td>Creates space inside an element</td>
+        </tr>
+        <tr>
+          <td>Border</td>
+          <td>Adds a border around an element</td>
+        </tr>
+      </table>
+    </div>
+    <br />
+    <br />
+    <br />
+    <div>
+      <table class="payment-table">
+        <thead class="TH">
+          <tr>
+            <th>Processing ACH payment</th>
+            <th>Traditional flow</th>
+            <th>Stripe</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Manual verification</td>
+            <td>Slow processing</td>
+            <td class="tick">✓</td>
+          </tr>
+          <tr>
+            <td>Paper-based forms</td>
+            <td>Multiple steps</td>
+            <td class="tick">✓</td>
+          </tr>
+          <tr>
+            <td>Bank dependency</td>
+            <td>Higher failure rate</td>
+            <td class="tick">✓</td>
+          </tr>
+          <tr>
+            <td>Limited automation</td>
+            <td>Human errors</td>
+            <td class="tick">✓</td>
+          </tr>
+          <tr>
+            <td>Delayed settlement</td>
+            <td>Manual tracking</td>
+            <td class="tick">✓</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- end of 3 Tables -->
+
+    <div class="container">
+      <!-- Top Header -->
+      <div class="top-bar">
+        <h2>Invoices</h2>
+
+        <div class="actions">
+          <button class="btn">🔍 Filter</button>
+          <button class="btn">➕ New</button>
+          <button class="btn">⬇ Export</button>
+        </div>
+      </div>
+
+      <!-- Horizontal Menu -->
+      <ul class="menu">
+        <li class="active">All</li>
+        <li>Drafts</li>
+        <li>Outstanding</li>
+        <li>Past due</li>
+        <li>Paid</li>
+      </ul>
+
+      <!-- Table -->
+      <table class="invoice-table">
+        <thead>
+          <tr>
+            <th>Amount</th>
+            <th>Invoice Number</th>
+            <th>Customer</th>
+            <th>Due</th>
+            <th>Created</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="status open">Open</span> $1,200</td>
+            <td>#INV-001</td>
+            <td>John Doe</td>
+            <td>Mar 12, 2026</td>
+            <td>Feb 01, 2026</td>
+          </tr>
+          <tr>
+            <td><span class="status accepted">Accepted</span> $950</td>
+            <td>#INV-002</td>
+            <td>Alex Smith</td>
+            <td>Mar 15, 2026</td>
+            <td>Feb 03, 2026</td>
+          </tr>
+          <tr>
+            <td><span class="status open">Open</span> $2,300</td>
+            <td>#INV-003</td>
+            <td>Michael Lee</td>
+            <td>Mar 20, 2026</td>
+            <td>Feb 05, 2026</td>
+          </tr>
+          <tr>
+            <td><span class="status accepted">Accepted</span> $780</td>
+            <td>#INV-004</td>
+            <td>Emma Brown</td>
+            <td>Mar 25, 2026</td>
+            <td>Feb 07, 2026</td>
+          </tr>
+          <tr>
+            <td><span class="status open">Open</span> $1,450</td>
+            <td>#INV-005</td>
+            <td>David Wilson</td>
+            <td>Mar 28, 2026</td>
+            <td>Feb 09, 2026</td>
+          </tr>
+          <tr>
+            <td><span class="status accepted">Accepted</span> $600</td>
+            <td>#INV-006</td>
+            <td>Sarah Khan</td>
+            <td>Apr 01, 2026</td>
+            <td>Feb 10, 2026</td>
+          </tr>
+          <tr>
+            <td><span class="status open">Open</span> $1,980</td>
+            <td>#INV-007</td>
+            <td>Chris Martin</td>
+            <td>Apr 05, 2026</td>
+            <td>Feb 11, 2026</td>
+          </tr>
+          <tr>
+            <td><span class="status accepted">Accepted</span> $850</td>
+            <td>#INV-008</td>
+            <td>Linda Green</td>
+            <td>Apr 10, 2026</td>
+            <td>Feb 12, 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <br />
+    <br />
+    <br />
+    <div class="lessons">
+      <div class="lesson1">
+        <h5>Lessons 1</h5>
+        <h3>HTML Syntax</h3>
+        <ul class="Ul1">
+          <li>Learn HTML tags</li>
+          <br />
+          <li>Discover the tree-structure format of HTML</li>
+          <br />
+          <li>Learn aboyt and install a text editor</li>
+        </ul>
+      </div>
+      <!-- end lesson1 -->
+      <div class="lesson1">
+        <h5>Lessons 2</h5>
+        <h3>HTML Syntax Problem Set</h3>
+        <ul class="Ul1">
+          <li>Add headers to structure a page</li>
+          <br />
+          <li>Create a list of items</li>
+          <br />
+          <li>Add images to an existing site</li>
+        </ul>
+      </div>
+      <!-- end Lesson 2 -->
+      <div class="lesson1">
+        <h5>Lessons 3</h5>
+        <h3>CSS Syntax</h3>
+        <ul class="Ul1">
+          <li>Write A CSS Ruleset</li>
+          <br />
+          <li>Use CSS Units to place content on the page</li>
+          <br />
+          <li>Use Developer Tools to debug CSS</li>
+        </ul>
+      </div>
+      <!-- end of Lesson 3 -->
+    </div>
+    <br />
+    <br />
+    <br />
+    <div class="newsletter">
+      <h1>The creator marketing platform for your newsletter</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur
+        incidunt quos odit dolorem ex culpa pariatur, eligendi deleniti
+        accusantium quasi quod explicabo nam voluptatem voluptas et nemo
+        corrupti delectus sed.
+      </p>
+      <br />
+      <button class="StartyourButton">Start your free trail</button>
+      <p>✓ 14-day free trail</p>
+      <p>✓ No credit card required</p>
+      <p>✓ Cancel anytime</p>
+    </div>
+
+    <div class="feature-box">
+      <div class="icon">
+        <span class="circle big"></span>
+        <span class="circle small"></span>
+      </div>
+
+      <div class="divider"></div>
+
+      <p>Unlimited number of users</p>
+      <div class="divider"></div>
+
+      <p>Unlimited projects</p>
+      <div class="divider"></div>
+
+      <p>Advanced analytics</p>
+      <div class="divider"></div>
+
+      <p>Priority support</p>
+      <div class="divider"></div>
+
+      <p>Custom integrations</p>
+      <div class="divider"></div>
+
+      <p>Team collaboration</p>
+      <div class="divider"></div>
+
+      <p>Secure data storage</p>
+      <div class="divider"></div>
+
+      <p>Cloud access</p>
+      <div class="divider"></div>
+
+      <p>Regular updates</p>
+    </div>
+  </body>
+</html>

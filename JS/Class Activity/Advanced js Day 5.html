@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="title">welcome</h1>
+    <p class="demo">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, est modi
+      ut quis veniam exercitationem dolore doloremque eos illo? Blanditiis eos
+      recusandae repellat non dicta animi accusantium quis repellendus odit.
+    </p>
+    <h2 class="demo">English</h2>
+
+    <!-- changing all elements by loop -->
+
+    <li>Base One</li>
+    <li>Base Two</li>
+    <li>Base Three</li>
+    <li>Base Four</li>
+
+    <h1 id="titleTwo">Computer</h1>
+    <p class="pa">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloribus soluta
+      quas mollitia expedita nulla id tenetur vitae, hic reprehenderit, debitis
+      a libero nemo quidem inventore incidunt. Maxime recusandae atque odit!
+    </p>
+
+    <li class="links">HTML</li>
+    <li class="links">CSS</li>
+    <li class="links">Bootstrap</li>
+    <li class="links">JavaScript</li>
+    <li class="links">React Native</li>
+
+    <h1 id="phone">Phones</h1>
+    <li class="phone-model">Apple</li>
+    <p class="phone-description">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Enim
+      necessitatibus sint rerum corporis, asperiores nostrum ipsa perspiciatis
+      harum, impedit quisquam omnis, veritatis ipsum nisi cupiditate quasi odio
+      velit. Hic, eveniet!
+    </p>
+    <li class="phone-model">Samsung</li>
+    <p class="phone-description">
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. At, enim.
+      Deleniti expedita, eaque sit error facere adipisci nam inventore suscipit
+      voluptatibus reprehenderit odio perspiciatis quos laborum provident neque
+      laboriosam accusantium.
+    </p>
+    <li class="phone-model">Google Pixel</li>
+    <p class="phone-description">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam illo nihil
+      placeat expedita amet magni laudantium voluptatibus! Odit ratione, modi
+      doloremque sed accusamus impedit voluptates ea qui, perspiciatis minima
+      quas.
+    </p>
+    <li class="phone-model">OnePlus</li>
+    <p class="phone-description">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam illo nihil
+      placeat expedita amet magni laudantium voluptatibus! Odit ratione, modi
+      doloremque sed accusamus impedit voluptates ea qui, perspiciatis minima
+      quas.
+    </p>
+
+    <script>
+      let text = document.querySelector("#title");
+      text.style.color = "red";
+
+      let para = document.querySelector(".demo");
+      para.style.color = "blue";
+
+      let items = document.querySelectorAll("li");
+      for (let i = 0; i < items.length; i++) {
+        items[i].style.color = "green";
+      }
+
+      let titleTwo = document.querySelector("#titleTwo");
+      titleTwo.style.color = "purple";
+
+      let pa = document.querySelector(".pa");
+      pa.style.color = "orange";
+
+      let links = document.querySelectorAll(".links");
+      for (let i = 0; i < links.length; i++) {
+        links[i].style.color = "BlueViolet";
+      }
+
+      let phoneTitle = document.querySelector("#phone");
+      phoneTitle.style.color = "DarkRed";
+
+      let phoneModels = document.querySelectorAll(".phone-model");
+      for (let i = 0; i < phoneModels.length; i++) {
+        phoneModels[i].style.color = "orangeRed";
+      }
+
+      let phoneDescriptions = document.querySelectorAll(".phone-description");
+      for (let i = 0; i < phoneDescriptions.length; i++) {
+        phoneDescriptions[i].style.color = "darkblue";
+      }
+    </script>
+  </body>
+</html>

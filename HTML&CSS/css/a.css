@@ -1,0 +1,16 @@
+ul{
+    list-style: circle;
+}
+
+nav{
+    padding: 12px;
+    background-color: blue;
+}
+ul{
+    display: flex;gap: 2rem;
+    list-style-type: none;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+}

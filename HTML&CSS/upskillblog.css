@@ -1,0 +1,294 @@
+.navbar{
+display: flex;
+padding: 15px;
+}
+
+.ulli{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 70px;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.button{
+    display: flex;
+    gap: 1rem;
+}
+
+.btn{
+    border: 1px solid grey;
+    padding: 5px 10px;
+    background-color: white;
+    color: black;
+    border-radius: 25px;
+    width: 100px;
+    height: 40px;
+}
+.btn:hover{
+    background-color: #8ab2dd;
+    color: white;
+    cursor: pointer;
+}
+.btn1{
+    border: none;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 25px;
+    width: 150px;
+    height: 40px;
+}
+.btn1:hover{
+    background-color: #89aace;
+    cursor: pointer;
+}
+/* end of navbar */
+.ourblog{
+    background-color: rgb(224, 245, 245);
+    text-align: center;
+    padding: 20px 30px;
+    height: 300px;
+}
+.ourblog h1{
+    margin-top: 100px;
+}
+
+.btnlist1{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;;
+}
+.but{
+    border: none;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 25px;
+    height: 30px;
+}
+.but:hover{
+    background-color: #89aace;
+    cursor: pointer;
+}
+.but1{
+    border: 1px solid grey;
+    padding: 5px 10px;
+    border-radius: 25px;
+    height: 30px;
+}
+.but1:hover{
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+.micbtn{
+    background-color: rgb(203, 239, 245);
+    border: none;
+    border-radius: 20px;
+    padding: 5px 5px;
+    height: 30px;
+}
+.micbtn:hover{
+    background-color: #1b9494;
+    color: white;
+    cursor: pointer;
+}
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4rem;
+    justify-content: center;
+    border-radius: 10px;
+    margin-top: 100px;
+    padding: 15px;
+}
+.card1{
+    background-color: rgb(247, 242, 242);
+    border-radius: 10px;
+    padding: 15px;
+    width: 430px;
+    box-shadow: 5px 5px 5px rgb(219, 218, 218);
+}
+.pc{
+    color: gray
+}
+/* end of cards */
+
+.layout{
+    background-color: #61aaf8;
+    color: white;
+    padding: 25px;
+    border: 0px solid white;
+    border-radius: 30px;
+    text-align: left;
+    margin-top: 100px;
+    width: 70%;
+    margin-left: 15%;
+    position: relative;
+    top: 50px;
+}
+.startbtn{
+    background-color: white;
+    color: #007bff;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 25px;
+    width: 150px;
+    height: 40px;
+    box-shadow: #007bff(220, 220, 220) 2px 1px 1px 2px;
+}
+.startbtn:hover{
+    background-color: #3998ff;
+    color: white;
+    cursor: pointer;
+    box-shadow: 1px 1px 1px 1px #9bc2ec;
+}
+
+.end{
+    background-color: rgb(243, 241, 241);
+    height: 600px;
+    box-shadow: 0px 0px 10px 5px rgb(214, 214, 214);
+}
+
+.inside{
+    display: flex; gap: 6rem;
+    background-color: white;
+    border: 0.5px solid rgb(221, 220, 220);
+    border-radius: 15px;
+    width: 84%;
+    height: 400px;
+    position: relative;
+    bottom: 470px;
+    left: 125px;
+    padding: 15px;
+}
+.inside1{
+padding: 15px;
+color: rgb(58, 58, 58);
+width: 300px;
+height: 30px;
+}
+.QR{
+    border: 1px solid grey;
+    box-shadow: 1px 1px 10px 1px rgb(131, 131, 131);
+}
+.QR:hover{
+    box-shadow: 2px 2px 10px 2px grey;
+    cursor: pointer;
+}
+.icons:hover{
+    cursor: pointer;
+    box-shadow: 1px 1px 10px 1px grey;
+}
+.{
+    font-weight: bold;
+    border-bottom: 2px solid #4f46e5;
+    position: relative;
+}
+.ul2{
+    display: flex;
+    gap: 1rem;
+    margin-top: 30px;
+    list-style: none;
+    flex-direction: column;
+    color: gray;
+}
+.last{
+    display: flex;
+    margin-left: 40px;
+}
+
+
+
+@media screen and (min-width: 320px) and (max-width: 600px) {
+    .navbar img{
+     width: 300px;
+    }
+
+    .ulli{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    .btn{
+        margin-left: 100px;
+    }
+    .ourblog{
+        width: 700px;
+        margin: 50px;
+    }
+    .btnlist1{
+        margin-left: 350px;
+    }
+    .but1{
+    height: 60px;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-left: 100px;
+    }
+    .card1{
+        width: 600px;
+    }
+    .layout{
+        width: 650px;
+    }
+    .end{
+     width: 850px;
+     height: 1000px;
+    }
+    .inside{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        width: 650px;
+        height: 850px;
+        position: relative;
+        bottom: 900px;
+        text-align: end;
+    }
+}
+
+@media screen and (min-width: 600px) and (max-width: 900px){
+    .ulli{
+        gap: 4rem;
+    }
+    .btn{
+    margin-left: 100px;
+    }
+    .ourblog{
+        width: 1000px;
+    }
+    .btnlist1{
+        margin-left: 300px;
+    }
+    .but1{
+    height: 60px;
+    }
+    .card{
+        display: grid;
+        grid-template-columns: repeat(2, 400px);
+        grid-template-rows: repeat(3, 600px);
+        margin-left: 200px;
+        gap: 6rem;
+    }
+    .layout{
+        width: 800px;
+    }
+    .end{
+     width: 1100px;
+     height: 800px;
+    }
+    .inside{
+        gap: 1rem;
+        width: 900px;
+        height: 600px;
+        position: relative;
+        bottom: 700px;
+    }
+}

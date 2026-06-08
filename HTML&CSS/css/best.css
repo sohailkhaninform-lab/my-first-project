@@ -1,0 +1,13 @@
+.main{
+    
+}
+
+.box{
+    flex-grow: 1;
+    background-color: blue;
+    flex-basis: 100px;c
+    width:300px
+}
+.box2{
+    flex-grow: 2;
+}

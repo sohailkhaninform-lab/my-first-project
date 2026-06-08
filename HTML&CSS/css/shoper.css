@@ -1,0 +1,41 @@
+.navbar{
+    display: 
+    flex;
+    padding: 25px;
+}
+
+.h4{
+    margin-left: 100px;
+}
+
+.ul{
+    display: 
+    flex;
+    gap: 3rem;
+    list-style: none;
+    margin-left: 300px;
+}
+
+.card1{
+    display: 
+    flex;
+    padding: 25px;
+gap: 30rem;
+background-color: rgb(245, 243, 243);
+border-radius: 20px;
+}
+.left1{
+width: 50%;
+}
+.right1{
+    width: 50%;
+}
+.btn{
+    border: none;
+    border-radius: 25px;
+    margin-top: 100px;
+    width: 200px;
+    height: 50px;
+    background-color: #3aaff8;
+    color: white;
+}

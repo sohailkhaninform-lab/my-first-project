@@ -1,0 +1,27 @@
+#tablehead{
+    background-color: rgb(5, 4, 90);
+    color: white;
+    
+}
+#tabletd{
+}
+table,th,td{
+    border: 10px solid;
+    border-collapse: 10px;
+    background-color: rgb(55, 128, 14);
+}
+table{
+    text-align: left;
+    text-align: right;
+    text-align: center;
+
+
+    vertical-align: top;
+    vertical-align: middle;
+    vertical-align: bottom;
+
+    vertical-align: middle;
+}
+tr:nth-child(even){
+    background-color: rgb(76, 76, 153);
+}

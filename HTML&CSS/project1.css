@@ -1,0 +1,51 @@
+.ul{
+    display: flex;
+    padding: 15px;
+    gap: 6rem;
+    justify-content: center;
+    list-style: none;
+    height: 30px;
+    border-radius: 10px;
+    background-color: #333;
+color: white;
+}
+
+
+
+.container{
+    display: grid;
+    grid-template: repeat(2, 600px) / repeat(3, 510px);
+    gap: 4rem;
+    justify-content: center;
+}
+
+.btn{
+    background-color: #0077bf;
+    color: white;
+    height: 50px;
+    width: 200px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.box{
+    padding: 15px;
+    padding: 15px;
+    background-color: rgb(240, 240, 240);
+    height: 600px;
+    border-radius: 25px;
+    box-shadow: gray;
+}
+
+.footer{
+    margin-top: 100px;
+    padding: 15px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #333;
+    color: white;
+}
+.footer p{
+    text-align: center;
+}

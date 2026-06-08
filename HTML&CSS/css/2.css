@@ -1,0 +1,35 @@
+.L{
+    padding: 15px;
+    width: 350px;
+    border-radius: 9px;
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+.L h2{
+    color: #292443;
+    width: 350px;
+}
+.L p{
+    font-size: 20px;
+    width: 350px;
+}
+.L img{
+    border-radius: 9px;;
+}
+
+.main{
+    display: flex;
+    gap: 5rem;
+}
+
+
+.H{
+    background:linear-gradient( 211deg, gold, rgb(7, 7, 36));
+}
+
+
+.g{
+    background: linear-gradient( rgb(60, 3, 94), rgb(128, 34, 172));
+}
+.H{
+    border: 2px solid rgb(10, 7, 58);
+}
